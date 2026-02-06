@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo Circular -->
+  <circle cx="256" cy="256" r="256" fill="#212121"/>
+  
+  <!-- Grupo de símbolos desplazados a la izquierda -->
+  <g transform="translate(-45, 0)">
+    <!-- Símbolo / (Slash) -->
+    <path d="M198 362 L268 150 H308 L238 362 H198 Z" fill="#E0E0E0"/>
+    
+    <!-- Símbolo > (Arrow) -->
+    <path d="M330 185 L430 256 L330 327 V285 L395 256 L330 227 V185 Z" fill="#FF6F00"/>
+  </g>
+</svg>
